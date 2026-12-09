@@ -1,0 +1,123 @@
+﻿<DanFormulas><List>
+
+	<!--十万回灵丹
+	<Dan Name="Dan_evth_10wling">				
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_evth_10wling</ItemName>		对应key 
+		<Level>1</Level>								炼丹技能等级 
+		<SuccessRate>1</SuccessRate>					成功率 
+		<Count>1</Count>								成丹数量 
+	</Dan>
+	-->
+	
+	<!--神性神丹-->
+	<Dan Name="Dan_evth_shenxingshen">				
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_evth_shenxingshen</ItemName>
+		<Level>1</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+	
+	<!--人性神丹-->
+	<Dan Name="Dan_evth_renxingshen">				
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_evth_renxingshen</ItemName>
+		<Level>1</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+	
+	
+	<!--神万居神丹-->
+	<Dan Name="Dan_evth_shenwjushen">				
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_evth_shenwjushen</ItemName>
+		<Level>1</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+	
+	<!--神千拆神丹-->
+	<Dan Name="Dan_evth_shenqchaishen">				
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_evth_shenqchaishen</ItemName>
+		<Level>1</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+	
+	
+	<!--窃天仙丹-->
+	<Dan Name="Dan_evth_qietxdxian">				
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_evth_qietxdxian</ItemName>
+		<Level>1</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+	
+	<!--得道仙丹-->
+	<Dan Name="Dan_evth_dedaoxian">				
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_evth_dedaoxian</ItemName>
+		<Level>1</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+	
+	<!--失道仙丹-->
+	<Dan Name="Dan_evth_shidaoxian">				
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_evth_shidaoxian</ItemName>
+		<Level>1</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+	
+	<!--功德仙丹-->
+	<Dan Name="Dan_evth_gongdexian">				
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_evth_gongdexian</ItemName>
+		<Level>1</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+	
+	<!--长生仙丹-->
+	<Dan Name="Dan_evth_changshenxian">				
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_evth_changshenxian</ItemName>
+		<Level>1</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+	
+	<!--起死回生丹-->
+	<Dan Name="Dan_evth_qishsdan">				
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_evth_qishsdan</ItemName>
+		<Level>1</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+	
+	<!--一百心境丹-->
+	<Dan Name="Dan_evth_yibxjd">				
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_evth_yibxjd</ItemName>
+		<Level>1</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+	
+	<!--自毁魔丹-->
+	<Dan Name="Dan_evth_zihmdmo">				
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_evth_zihmdmo</ItemName>
+		<Level>1</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+	
+</List></DanFormulas>
